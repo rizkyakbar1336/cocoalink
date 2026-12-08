@@ -1,0 +1,21 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base {
+  :root {
+    --background: 60 14% 98%;      /* putih kapas */
+    --foreground: 18 38% 14%;      /* cokelat biji fermentasi */
+    --primary: 158 42% 20%;        /* hijau daun kakao */
+    --primary-foreground: 60 14% 98%;
+    --accent: 41 78% 52%;          /* kuning buah kakao matang */
+    --accent-foreground: 18 38% 14%;
+    --muted: 30 12% 94%;
+    --muted-foreground: 18 12% 40%;
+    --card: 0 0% 100%;
+    --border: 30 12% 88%;
+    --ring: 158 42% 20%;
+    --radius: 0.875rem;
+  }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  h1,h2,h3 { @apply font-display tracking-tight; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-ring; }
+}
